@@ -378,7 +378,7 @@ export default function PublicInterestFoundationPage() {
             <SectionTitle
               badge="ABOUT NPOLAP"
               title="헤리티지 자산 설계 기반 통합 컨설팅"
-              desc="많은 이들이 공익법인을 ‘설립 절차’로 이해합니다. 진정한 공익법인은 단순한 조직이 아니라, 설립구성원들의 철학과 사회적 책임이 제도화된 구조입니다. NPOLAP은 법률과 행정, 브랜딩과 디지털 아카이브를 통합하여 철학이 선언에 머무르지 않고 실제로 작동하는 시스템을 설계합니다."
+              desc={<>공익법인은 서류상의 ‘행정 절차’가 아니라,<br />설립자의 철학과 사회적 책임이 제도화된 살아있는 구조입니다.<br />법률과 행정, 브랜딩과 디지털 아카이브를 통합해,<br />철학이 선언에 그치지 않고 스스로 작동하는 시스템을 설계합니다.</>}
               center
             />
             <div className="mt-14 grid gap-6 md:grid-cols-3">
@@ -398,7 +398,7 @@ export default function PublicInterestFoundationPage() {
             <SectionTitle
               badge="MEMBERS"
               title="전문가 협업 기반의 실행 구조"
-              desc="공익법인 설립은 절차가 아니라 철학과 구조의 설계에서 시작됩니다. 목적사업, 출연 자산, 정관 설계, 문서, 허가, 시스템 구축과 운영 방향의 실행까지 통합적으로 설계합니다."
+              desc={<>공익법인 설립은 철학과 구조의 설계에서 출발합니다.<br />목적사업의 정립과 출연자산 구성, 정관 및 핵심 문서 설계, 주무관청 허가,<br />현장 시스템 구축과 실행까지 전 과정을 통합적으로 설계합니다.</>}
               center
             />
             <div className="mt-14 grid gap-6 md:grid-cols-3">
@@ -419,7 +419,7 @@ export default function PublicInterestFoundationPage() {
             <SectionTitle
               badge="SERVICES"
               title="업무분야"
-              desc="공익법인 설립은 단순히 서류를 만드는 과정이 아니라, 설립자의 선의가 사회적 제도로 안착하는 설계의 시작입니다. 엔포렙은 설립자의 자산과 철학에 가장 최적화된 법적 형태를 제안하고 완성해 드립니다."
+              desc={<>공익법인 설립은 단순한 서류 작업이 아닙니다.<br />설립자의 선의를 사회적 제도로 안착시키는 구조 설계의 시작입니다.<br />NPOLAP(엔포렙)은 설립자의 자산과 철학에 최적화된 법적 형태를 완성합니다.</>}
               center
             />
             <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
@@ -447,7 +447,7 @@ export default function PublicInterestFoundationPage() {
             <SectionTitle
               badge="ESTABLISHMENT"
               title="공익법인 설립 유형 비교"
-              desc="어떤 일을 하고 싶은지(성격)와 무엇을 가지고 있는지(자원)를 분석하여, 우리 조직의 철학을 담기에 가장 적합하고 단단한 '그릇'을 설계하는 과정입니다."
+              desc={<>어떤 일을 하고 싶은지(성격)와 무엇을 가지고 있는지(자원)를 분석하여,<br />우리 조직의 철학을 담기에 가장 적합하고 단단한 '그릇'을 설계하는 과정입니다.</>}
               center
             />
 
