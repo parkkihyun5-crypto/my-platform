@@ -743,7 +743,7 @@ export default function HeritageOfficePage() {
             <SectionTitle
               badge="PLATFORM"
               title="철학과 구조를 잇는 통합 플랫폼"
-              desc={<>자산으로만 물려준 유산은 오래가지 못합니다.<br />설립자의 뜻을 사회의 공익으로 확장하고 시대를 넘어<br />계승할 제도의 그릇이 구조화될 때 비로소 다음 세대로 이어집니다.</>}
+              desc={<>유산이 자산으로만 승계되면 지속가능하지 않습니다.<br />유산의 뜻을 담은 사회를 향한 공익과 시대를 잇는<br />계승의 그릇이 구조화될 때 비로소 다음 세대로 이어집니다.</>}
               center
             />
 
