@@ -591,7 +591,7 @@ export default function HeritageOfficePage() {
                 </div>
 
                 <div
-                  className={`flex flex-col justify-center p-6 transition-all delay-150 duration-[1200ms] ease-out md:p-10 ${
+                  className={`flex flex-col justify-center p-6 transition-all delay-150 duration-[1200ms] ease-out md:p-10 lg:min-h-[640px] ${
                     legacyFilmVisible
                       ? "translate-x-0 opacity-100"
                       : "translate-x-6 opacity-0"
@@ -743,7 +743,7 @@ export default function HeritageOfficePage() {
             <SectionTitle
               badge="PLATFORM"
               title="철학과 구조를 잇는 통합 플랫폼"
-              desc="유산은 자산만으로 남지 않습니다. 설계와 운영, 공익과 계승이 함께 구조화될 때 비로소 다음 세대로 이어집니다."
+              desc={<>자산으로만 물려준 유산은 오래가지 못합니다.<br />설립자의 뜻을 사회의 공익으로 확장하고 시대를 넘어<br />계승할 제도의 그릇이 구조화될 때 비로소 다음 세대로 이어집니다.</>}
               center
             />
 
