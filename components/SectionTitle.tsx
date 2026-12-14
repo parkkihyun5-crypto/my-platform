@@ -1,7 +1,7 @@
 type SectionTitleProps = {
   badge?: string;
   title: string;
-  desc?: string;
+  desc?: import("react").ReactNode;
   center?: boolean;
 };
 
