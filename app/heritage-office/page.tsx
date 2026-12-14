@@ -575,7 +575,7 @@ export default function HeritageOfficePage() {
             >
               <div className="grid lg:grid-cols-[1.1fr_0.9fr]">
                 <div
-                  className={`relative aspect-video w-full bg-black transition-all duration-[1400ms] ease-out ${
+                  className={`relative aspect-video w-full bg-black transition-all duration-[1400ms] ease-out lg:aspect-auto lg:min-h-[560px] ${
                     legacyFilmVisible
                       ? "scale-100 opacity-100"
                       : "scale-[1.03] opacity-0"
@@ -591,7 +591,7 @@ export default function HeritageOfficePage() {
                 </div>
 
                 <div
-                  className={`flex flex-col justify-center p-6 transition-all delay-150 duration-[1200ms] ease-out md:p-10 lg:min-h-[640px] ${
+                  className={`flex flex-col justify-center p-6 transition-all delay-150 duration-[1200ms] ease-out md:p-10 ${
                     legacyFilmVisible
                       ? "translate-x-0 opacity-100"
                       : "translate-x-6 opacity-0"
