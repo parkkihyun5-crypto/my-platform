@@ -427,8 +427,8 @@ export default function SocialEnterprisePage() {
           <SectionTitle
             badge="Benefits"
             title="사회적기업 의미와 혜택"
-            desc="빵을 팔기 위해 고용하는 것이 아니라, 고용하기 위해 빵을 팝니다. 빵은 수단일 뿐, 본질은 그 빵을 만드는 사람의 일상을 지키는 일입니다.
-            목적과 수단이 뒤바뀌지 않도록 중심을 잡는 것, 사회적 기업가가 실천해야할 가장 숭고한 약속입니다."
+            desc={<>빵을 팔기 위해 고용하는 것이 아니라, 고용하기 위해 빵을 팝니다.<br />빵은 수단일 뿐, 본질은 그 빵을 만드는 사람의 일상을 지키는 일입니다.<br />
+            목적과 수단이 뒤바뀌지 않도록 일에 대한 본질의 중심을 잡는 것,<br />사회적 기업가가 실천해야할 가장 숭고한 약속입니다.</>}
             center
           />
 
@@ -627,7 +627,7 @@ export default function SocialEnterprisePage() {
             <SectionTitle
               badge="Articles & Registration"
               title="정관 필수사항과 법인 설립등기"
-              desc="사회적기업은 일반 회사 정관과 달리 사회적 목적 달성을 위한 필수 항목을 포함하고, 인증 신청 시 공증받은 정관을 제출해야 합니다."
+              desc={<>일반 영리법인의 정관이 이윤 추구와 지배구조를 다룬다면,<br />사회적기업의 정관은 사회적 목적 실현이라는 필수사항을 담아야 합니다.<br />인증 신청 시 법적 공신력을 확보한 공증 정관 제출은 필수입니다.</>}
               center
             />
 
@@ -693,7 +693,7 @@ export default function SocialEnterprisePage() {
           <SectionTitle
             badge="Certification Process"
             title="사회적기업 인증 절차와 신청서류"
-            desc="인증은 통합정보시스템에서 신청하고, 서류 검토와 현장실사, 중앙부처 추천, 전문위원회 심사를 거쳐 인증서를 교부받는 흐름입니다."
+            desc={<>사회적기업 인증은 통합정보시스템을 통해 신청합니다.<br />이후 서류 검토와 현장실사, 중앙부처 추천, 전문위원회 심사를 거쳐<br />모두 통과되면 인증서를 교부로 완성됩니다.</>}
             center
           />
 
