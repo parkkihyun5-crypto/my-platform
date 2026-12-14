@@ -524,7 +524,7 @@ export default function EcoPionPage() {
             <SectionTitle
               badge="Definition"
               title="에코피온은 자산을 유산으로 바꾸는 문명설계자입니다"
-              desc="Eco-pion은 Economy, Ecology, Pio의 의미를 결합한 새로운 직업군입니다. 경제를 삶을 운영하는 수단으로 이해하고, 생태를 생명의 본질로 바라보며, 기술과 인간성, 자산과 공익, 가문과 사회를 하나의 지속 가능한 구조로 연결합니다."
+              desc={<>Eco-pion(에코피언)은<br />Economy(경제), Ecology(생태), Pio(헌신·사명)의 정신을,<br />하나로 묶어낸 새로운 시대의 직업군입니다.<br />경제는 삶을 지탱하는 수단으로, 생태는 생명의 근원적 본질로 바라보며,<br />분리되어 있던 기술과 인간성, 자산과 공익, 가문과 사회를<br />지속 가능한 하나의 구조로 설계하고 연결합니다.</>}
               center
             />
 
